@@ -1,0 +1,60 @@
+{
+  "taskId": "7cea3cbe61f6ca40f829464f7859d426",
+  "parentMusicId": "",
+  "param": "{\"callBackUrl\":\"https://example.com/callback\",\"customMode\":false,\"instrumental\":false,\"model\":\"V4_5ALL\",\"prompt\":\"bitpop in the style of slagsm\u00e5lsklubben\",\"style\":\"\",\"title\":\"\",\"vocalGender\":\"male\"}",
+  "response": {
+    "taskId": "7cea3cbe61f6ca40f829464f7859d426",
+    "sunoData": [
+      {
+        "id": "3ca5bc77-ffa6-4aad-a105-0f7112ffb47d",
+        "prompt": "[Verse 1]\nI missed the train by half a minute\nBought a map, then walked right through it\nMy coffee tipped, my shoelace snapped\nStill made the meeting, somewhat damp\n\n[Pre-Chorus]\nThe day keeps throwing little tricks\nI count to four, then change the mix\n\n[Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Verse 2]\nThe elevator skipped my floor\nI took the stairs and found a door\nThat opened to the loading bay\nA very scenic extra way\n\n[Pre-Chorus]\nThe day keeps throwing little tricks\nI count to four, then change the mix\n\n[Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Bridge]\nMaybe late is just a style\nMaybe lost is worth the miles\nIf the whole thing goes askew\nWe\u2019ll make a better story too\n\n[Instrumental Break]\n\n[Final Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Outro]\nHere we are\nHere we are",
+        "title": "Getting Nowhere Fast",
+        "tags": "Bitpop with Swedish electro-pop character, brisk four-on-the-floor kick, crisp claps, rubbery synth bass, bright square-wave arpeggios and playful 8-bit melodic hooks. Compact, bouncing verses open into a bigger singalong chorus; add quick synth fills and a lively instrumental break. Energetic, cheeky delivery with clean, upfront vocals, tight low end, sharp transients, and colorful lo-fi digital textures.",
+        "createTime": 1795922404778,
+        "duration": 162.68,
+        "audio_url": "https://tempfile.aiquickdraw.com/r/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "source_audio_url": "",
+        "stream_audio_url": "https://audiostream.api.box/stream/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "source_stream_audio_url": "https://audiostream.api.box/stream/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "image_url": "https://musicfile.sunoapi.org/M2NhNWJjNzctZmZhNi00YWFkLWExMDUtMGY3MTEyZmZiNDdk.jpeg",
+        "source_image_url": "https://cdn2.suno.ai/image_3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.jpeg",
+        "model_name": "chirp-goose",
+        "audioUrl": "https://tempfile.aiquickdraw.com/r/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "sourceAudioUrl": "",
+        "streamAudioUrl": "https://audiostream.api.box/stream/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "sourceStreamAudioUrl": "https://audiostream.api.box/stream/3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.mp3",
+        "imageUrl": "https://musicfile.sunoapi.org/M2NhNWJjNzctZmZhNi00YWFkLWExMDUtMGY3MTEyZmZiNDdk.jpeg",
+        "sourceImageUrl": "https://cdn2.suno.ai/image_3ca5bc77-ffa6-4aad-a105-0f7112ffb47d.jpeg",
+        "modelName": "chirp-goose"
+      },
+      {
+        "id": "0e4f2725-867f-4e47-94cf-c4c405ae110c",
+        "prompt": "[Verse 1]\nI missed the train by half a minute\nBought a map, then walked right through it\nMy coffee tipped, my shoelace snapped\nStill made the meeting, somewhat damp\n\n[Pre-Chorus]\nThe day keeps throwing little tricks\nI count to four, then change the mix\n\n[Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Verse 2]\nThe elevator skipped my floor\nI took the stairs and found a door\nThat opened to the loading bay\nA very scenic extra way\n\n[Pre-Chorus]\nThe day keeps throwing little tricks\nI count to four, then change the mix\n\n[Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Bridge]\nMaybe late is just a style\nMaybe lost is worth the miles\nIf the whole thing goes askew\nWe\u2019ll make a better story too\n\n[Instrumental Break]\n\n[Final Chorus]\nUp we go, around again\nLaughing at the plans we made\nWrong-way turn, but here we are\nMaking good time, getting nowhere fast\n\n[Outro]\nHere we are\nHere we are",
+        "title": "Getting Nowhere Fast",
+        "tags": "Bitpop with Swedish electro-pop character, brisk four-on-the-floor kick, crisp claps, rubbery synth bass, bright square-wave arpeggios and playful 8-bit melodic hooks. Compact, bouncing verses open into a bigger singalong chorus; add quick synth fills and a lively instrumental break. Energetic, cheeky delivery with clean, upfront vocals, tight low end, sharp transients, and colorful lo-fi digital textures.",
+        "createTime": 1795922404778,
+        "duration": 174.72,
+        "audio_url": "https://tempfile.aiquickdraw.com/r/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "source_audio_url": "",
+        "stream_audio_url": "https://audiostream.api.box/stream/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "source_stream_audio_url": "https://audiostream.api.box/stream/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "image_url": "https://musicfile.sunoapi.org/MGU0ZjI3MjUtODY3Zi00ZTQ3LTk0Y2YtYzRjNDA1YWUxMTBj.jpeg",
+        "source_image_url": "https://cdn2.suno.ai/image_0e4f2725-867f-4e47-94cf-c4c405ae110c.jpeg",
+        "model_name": "chirp-goose",
+        "audioUrl": "https://tempfile.aiquickdraw.com/r/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "sourceAudioUrl": "",
+        "streamAudioUrl": "https://audiostream.api.box/stream/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "sourceStreamAudioUrl": "https://audiostream.api.box/stream/0e4f2725-867f-4e47-94cf-c4c405ae110c.mp3",
+        "imageUrl": "https://musicfile.sunoapi.org/MGU0ZjI3MjUtODY3Zi00ZTQ3LTk0Y2YtYzRjNDA1YWUxMTBj.jpeg",
+        "sourceImageUrl": "https://cdn2.suno.ai/image_0e4f2725-867f-4e47-94cf-c4c405ae110c.jpeg",
+        "modelName": "chirp-goose"
+      }
+    ]
+  },
+  "status": "SUCCESS",
+  "type": "chirp-auk-turbo",
+  "operationType": "generate",
+  "errorCode": null,
+  "errorMessage": null,
+  "createTime": 1795922383000
+}
